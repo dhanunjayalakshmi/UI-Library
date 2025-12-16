@@ -10,14 +10,6 @@ This project demonstrates clean component architecture, reusable UI patterns, an
 - Modern component-based architecture
 - Responsive, mobile-first design
 
-## 📦 Components
-
-- Button
-- Card
-- Modal
-- Loader
-- Form with validation
-
 ## 🎯 Project Purpose
 
 This project was created to:
@@ -88,4 +80,4 @@ It avoids unnecessary complexity and focuses on patterns that clients actually u
 
 ## 👤 Author
 
-Dhanunjaya
+Dhanunjaya Ginjupalli
