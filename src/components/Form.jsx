@@ -14,17 +14,19 @@ const Form = () => {
 
     setError("");
     alert("Form submitted successfully!");
+    setEmail("");
   };
 
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white p-6 rounded-lg shadow-md max-w-sm"
+      className="bg-white p-6 rounded-lg shadow-lg max-w-sm space-y-2"
     >
       <label className="block mb-2 font-medium">Email</label>
       <input
         type="email"
         className="w-full border p-2 rounded mb-2"
+        placeholder="Please Enter your email here"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
       />

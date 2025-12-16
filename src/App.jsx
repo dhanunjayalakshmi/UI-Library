@@ -98,8 +98,8 @@ function App() {
           <Table columns={columns} data={data} />
         </section>
       </div> */}
-      <main className="max-w-6xl mx-auto p-6">
-        <h1 className="text-3xl font-bold text-center text-primary mb-8">
+      <main className="max-w-7xl mx-auto px-4 py-8">
+        <h1 className="text-3xl font-bold text-center text-primary mb-10">
           React UI Component Library
         </h1>
 
@@ -133,7 +133,7 @@ function App() {
           </ShowcaseCard>
 
           <ShowcaseCard title="Badge">
-            <div className="flex gap-2">
+            <div className="flex gap-2 flex-wrap">
               <Badge status="active" label="Active" />
               <Badge status="inactive" label="Inactive" />
               <Badge status="draft" label="Draft" />
