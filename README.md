@@ -1,3 +1,5 @@
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://ui-library-iota.vercel.app)
+
 # 📘 React UI Component Library
 
 A modern, reusable React UI Component Library built with React + Tailwind CSS.
@@ -61,8 +63,9 @@ Open the app in your browser to view the component showcase.
 
 ## 🌐 Live Demo
 
-Live demo will be deployed using Vercel
-(Added after deployment)
+🔗 **Live Preview:**
+
+https://ui-library-iota.vercel.app/
 
 ## 💡 What This Project Demonstrates
 
