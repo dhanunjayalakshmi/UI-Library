@@ -63,7 +63,6 @@ function App() {
                 message="Operation completed successfully!"
               />
             )}
-            {/* <Alert type="success" message="Success alert example" /> */}
           </ShowcaseCard>
 
           <ShowcaseCard title="Badge">

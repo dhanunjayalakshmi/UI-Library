@@ -17,7 +17,7 @@ const Table = ({ columns, data }) => {
 
         <tbody>
           {data.map((row, idx) => (
-            <tr key={idx} className="hover:bg-gray-50">
+            <tr key={idx} className="hover:bg-gray-50 cursor-pointer">
               {columns.map((col) => (
                 <td key={col.key} className="px-4 py-2 border-b text-gray-600">
                   {row[col.key]}
