@@ -23,7 +23,7 @@ const Navbar = () => {
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden text-gray-700"
+          className="md:hidden text-gray-700 cursor-pointer"
           onClick={() => setOpen(!open)}
           aria-label="Toggle Menu"
         >
