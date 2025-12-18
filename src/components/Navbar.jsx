@@ -33,7 +33,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {open && (
-        <div className="md:hidden border-t">
+        <div className="md:hidden border-t cursor-pointer">
           <nav className="flex flex-col px-4 py-2 gap-2">
             <a href="#" className="py-1 text-gray-700 hover:text-primary">
               Home
